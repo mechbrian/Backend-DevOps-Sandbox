@@ -1,0 +1,6 @@
+@Backend_DevOps_Sandbox_HostAddress = http://localhost:5063
+
+GET {{Backend_DevOps_Sandbox_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
